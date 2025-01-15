@@ -203,7 +203,7 @@ const config = {
               },
               {
                 label: 'Discord',
-                href: 'https://discord.gg/evmos',
+                href: 'https://discord.com/invite/evmos-809048090249134080',
               },
               {
                 label: 'Twitter',

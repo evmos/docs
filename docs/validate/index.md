@@ -70,4 +70,4 @@ Discord. This is important since users will want to have information about the e
 ## Community
 
 Discuss the finer details of being a validator and seek advise from the rest of the validator community on our
-[Discord](https://discord.gg/evmos).
+[Discord](https://discord.com/invite/evmos-809048090249134080).
